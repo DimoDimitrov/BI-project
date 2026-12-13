@@ -1,0 +1,14 @@
+> python main.py align P68871 Q9TT34
+
+Method:  Needleman-Wunsch (global), match +1, mismatch -1, linear gap penalty 2
+A:       P68871 (Homo sapiens), 147 aa
+B:       Q9TT34 (Pongo pygmaeus), 36 aa
+
+A  MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH
+                                                                                                                  |||||||||||||| |||||||||||||||||||||
+B  ---------------------------------------------------------------------------------------------------------------VCVLAHHFGKEFTPQVQAAYQKVVAGVANALAHKYH
+
+Score:     -188
+Length:    147
+Identity:  35/147 (23.8%)
+Gaps:      111

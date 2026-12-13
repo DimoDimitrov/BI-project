@@ -1,0 +1,43 @@
+> python main.py group Плацентни бозайници
+
+Group:   Плацентни бозайници
+Records: 93
+
+Sequence length (aa):
+measure         value
+--------------  -----
+min             145  
+median          146.0
+mean            146.1
+max             147  
+std. deviation  0.5  
+
+By order:
+order           records  min  median  mean   max
+--------------  -------  ---  ------  -----  ---
+Afrosoricida    1        146  146.0   146.0  146
+Artiodactyla    22       145  145.5   145.8  147
+Carnivora       29       146  146.0   146.1  147
+Chiroptera      13       146  146.0   146.1  147
+Cingulata       1        147  147.0   147.0  147
+Eulipotyphla    5        146  146.0   146.4  147
+Hyracoidea      1        146  146.0   146.0  146
+Lagomorpha      1        147  147.0   147.0  147
+Perissodactyla  5        146  146.0   146.0  146
+Pilosa          1        147  147.0   147.0  147
+Proboscidea     2        146  146.0   146.0  146
+Rodentia        10       146  146.0   146.2  147
+Scandentia      1        146  146.0   146.0  146
+Sirenia         1        146  146.0   146.0  146
+
+Length distribution:
+length  records                                
+------  -------  ------------------------------
+145     11       █████                         
+146     65       ██████████████████████████████
+147     17       ████████                      
+
+Identity to human HBB (P68871), Needleman-Wunsch, match +1, mismatch -1, gap 2:
+  mean 84.3%, median 84.4%, min 68.7%, max 91.2%
+  least similar: P02092 (Microtus xanthognathus), 68.7%
+  most similar:  P68053 (Martes foina), 91.2%

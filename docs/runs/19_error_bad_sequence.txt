@@ -1,0 +1,3 @@
+> python main.py query MVHL1?
+
+Invalid sequence: '1' at position 5 is not an amino acid letter

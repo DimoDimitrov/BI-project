@@ -1,0 +1,3 @@
+> python main.py show XXX
+
+No record with accession 'XXX'.

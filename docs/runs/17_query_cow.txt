@@ -1,0 +1,29 @@
+> python main.py query P02070 --top 5
+
+Query:   P02070 (Bos taurus), 145 aa (match +1, mismatch -1, gap penalty 2)
+
+Exact matches:
+accession  organism    group              
+---------  ----------  -------------------
+P02070     Bos taurus  Плацентни бозайници
+
+Most similar records (Smith-Waterman, local), top 5 of 242:
+#  accession  organism                  group                score  identity
+-  ---------  ------------------------  -------------------  -----  --------
+1  P02070     Bos taurus                Плацентни бозайници  145    100.0%  
+2  P67819     Bos gaurus frontalis      Плацентни бозайници  141    98.6%   
+3  P67820     Bubalus bubalis           Плацентни бозайници  141    98.6%   
+4  P02072     Bos grunniens             Плацентни бозайници  139    97.9%   
+5  P04245     Tragelaphus strepsiceros  Плацентни бозайници  137    97.2%   
+
+Best hit: P02070 (Bos taurus), score 145, identity 100.0%
+Region:   query 1..145, record 1..145
+
+A  MLTAEEKAAVTAFWGKVKVDEVGGEALGRLLVVYPWTQRFFESFGDLSTADAVMNNPKVKAHGKKVLDSFSNGMKHLDDLKGTFAALSELHCDKLHVDPENFKLLGNVLVVVLARNFGKEFTPVLQADFQKVVAGVANALAHRYH
+   |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+B  MLTAEEKAAVTAFWGKVKVDEVGGEALGRLLVVYPWTQRFFESFGDLSTADAVMNNPKVKAHGKKVLDSFSNGMKHLDDLKGTFAALSELHCDKLHVDPENFKLLGNVLVVVLARNFGKEFTPVLQADFQKVVAGVANALAHRYH
+
+Differences from human HBB (P68871), Needleman-Wunsch, identity 83.7%:
+  22 substitution(s), 2 deleted and 0 inserted letter(s)
+  P6A, S10A, L15F, N20K, P52A, G57N, G70D, A71S, D74N, L76M, A77K, N81D
+  T88A, R105K, C113V, H117R, H118N, P126V, V127L, A130D, Y131F, K145R

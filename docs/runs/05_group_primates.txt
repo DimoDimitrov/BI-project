@@ -1,0 +1,31 @@
+> python main.py group Примати
+
+Group:   Примати
+Records: 50
+
+Sequence length (aa):
+measure         value
+--------------  -----
+min             36   
+median          146.0
+mean            142.2
+max             147  
+std. deviation  21.4 
+
+By order:
+order     records  min  median  mean   max
+--------  -------  ---  ------  -----  ---
+Primates  50       36   146.0   142.2  147
+
+Length distribution:
+length  records                                
+------  -------  ------------------------------
+36      1        █                             
+41      1        █                             
+146     24       ██████████████████████████████
+147     24       ██████████████████████████████
+
+Identity to human HBB (P68871), Needleman-Wunsch, match +1, mismatch -1, gap 2:
+  mean 91.2%, median 94.6%, min 23.8%, max 100.0%
+  least similar: Q9TT34 (Pongo pygmaeus), 23.8%
+  most similar:  P68873 (Pan troglodytes), 100.0%

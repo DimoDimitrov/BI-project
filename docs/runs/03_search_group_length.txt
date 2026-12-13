@@ -1,0 +1,23 @@
+> python main.py search --group Плацентни бозайници --min-len 147 --max-len 147
+
+accession  organism_latin              organism_common                 taxon_group          length
+---------  --------------------------  ------------------------------  -------------------  ------
+P18983     Ailuropoda melanoleuca      Giant panda                     Плацентни бозайници  147   
+P14526     Bradypus tridactylus        Pale-throated three-toed sloth  Плацентни бозайници  147   
+P68230     Camelus bactrianus          Bactrian camel                  Плацентни бозайници  147   
+P68231     Camelus dromedarius         Dromedary                       Плацентни бозайници  147   
+P02087     Dasypus novemcinctus        Nine-banded armadillo           Плацентни бозайници  147   
+P68226     Lama glama                  Llama                           Плацентни бозайници  147   
+P68229     Lama guanicoe               Guanaco                         Плацентни бозайници  147   
+P68227     Lama vicugna                Vicugna                         Плацентни бозайници  147   
+P08535     Lepus europaeus             European hare                   Плацентни бозайници  147   
+P02094     Mesocricetus auratus        Golden hamster                  Плацентни бозайници  147   
+P04244     Panthera pardus orientalis  Amur leopard                    Плацентни бозайници  147   
+P02091     Rattus norvegicus           Rat                             Плацентни бозайници  147   
+B2KHZ4     Rhinolophus ferrumequinum   Greater horseshoe bat           Плацентни бозайници  147   
+Q2KPA4     Scalopus aquaticus          Eastern mole                    Плацентни бозайници  147   
+Q2KPA3     Scapanus orarius            Coast mole                      Плацентни бозайници  147   
+P02067     Sus scrofa                  Pig                             Плацентни бозайници  147   
+P68228     Vicugna pacos               Alpaca                          Плацентни бозайници  147   
+
+17 record(s) found.

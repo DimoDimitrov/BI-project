@@ -1,0 +1,28 @@
+> python main.py align HEAGAWGHEE PAWHEAE --matrix
+
+Method:  Needleman-Wunsch (global), match +1, mismatch -1, linear gap penalty 2
+A:       typed sequence, 10 aa
+B:       typed sequence, 7 aa
+
+Dynamic programming matrix (* = traceback path):
+         -    P    A    W    H    E    A    E 
+    -    0*  -2   -4   -6   -8  -10  -12  -14 
+    H   -2*  -1   -3   -5   -5   -7   -9  -11 
+    E   -4*  -3   -2   -4   -6   -4   -6   -8 
+    A   -6*  -5   -2   -3   -5   -6   -3   -5 
+    G   -8   -7*  -4   -3   -4   -6   -5   -4 
+    A  -10   -9   -6*  -5   -4   -5   -5   -6 
+    W  -12  -11   -8   -5*  -6   -5   -6   -6 
+    G  -14  -13  -10   -7*  -6   -7   -6   -7 
+    H  -16  -15  -12   -9   -6*  -7   -8   -7 
+    E  -18  -17  -14  -11   -8   -5*  -7*  -7 
+    E  -20  -19  -16  -13  -10   -7   -6   -6*
+
+A  HEAGAWGHE-E
+       || || |
+B  ---PAW-HEAE
+
+Score:     -6
+Length:    11
+Identity:  5/11 (45.5%)
+Gaps:      5

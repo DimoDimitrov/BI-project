@@ -1,0 +1,73 @@
+> python main.py stats --by order
+
+Sequence length by order:
+order                  records  min  median  mean   max  std 
+---------------------  -------  ---  ------  -----  ---  ----
+Accipitriformes        6        146  146.0   146.0  146  0.0 
+Afrosoricida           1        146  146.0   146.0  146  0.0 
+Anseriformes           9        146  146.0   146.2  147  0.4 
+Anura                  2        140  140.0   140.0  140  0.0 
+Apodiformes            1        146  146.0   146.0  146  0.0 
+Artiodactyla           22       145  145.5   145.8  147  0.9 
+Carangiformes          1        148  148.0   148.0  148  0.0 
+Carcharhiniformes      1        137  137.0   137.0  137  0.0 
+Carnivora              29       146  146.0   146.1  147  0.3 
+Ceratodontiformes      1        147  147.0   147.0  147  0.0 
+Charadriiformes        2        146  146.0   146.0  146  0.0 
+Chiroptera             13       146  146.0   146.1  147  0.3 
+Cichliformes           1        14   14.0    14.0   14   0.0 
+Ciconiiformes          1        146  146.0   146.0  146  0.0 
+Cingulata              1        147  147.0   147.0  147  0.0 
+Coelacanthiformes      1        146  146.0   146.0  146  0.0 
+Columbiformes          2        146  146.0   146.0  146  0.0 
+Crocodylia             5        146  146.0   146.0  146  0.0 
+Cypriniformes          1        147  147.0   147.0  147  0.0 
+Dasyuromorphia         2        87   117.0   117.0  147  42.4
+Didelphimorphia        1        147  147.0   147.0  147  0.0 
+Diprotodontia          4        146  146.0   146.2  147  0.5 
+Eulipotyphla           5        146  146.0   146.4  147  0.5 
+Gadiformes             3        147  147.0   147.0  147  0.0 
+Galliformes            4        146  146.0   146.2  147  0.5 
+Gymnotiformes          1        147  147.0   147.0  147  0.0 
+Heterodontiformes      1        141  141.0   141.0  141  0.0 
+Hyracoidea             1        146  146.0   146.0  146  0.0 
+Lagomorpha             1        147  147.0   147.0  147  0.0 
+Monotremata            2        146  146.5   146.5  147  0.7 
+Myliobatiformes        1        142  142.0   142.0  142  0.0 
+NCBI няма ранг разред  1        147  147.0   147.0  147  0.0 
+Passeriformes          3        146  146.0   146.0  146  0.0 
+Perciformes            9        146  146.0   146.4  147  0.5 
+Perissodactyla         5        146  146.0   146.0  146  0.0 
+Phoenicopteriformes    1        146  146.0   146.0  146  0.0 
+Pilosa                 1        147  147.0   147.0  147  0.0 
+Primates               54       36   146.5   142.6  154  20.6
+Proboscidea            2        146  146.0   146.0  146  0.0 
+Psittaciformes         2        146  146.0   146.0  146  0.0 
+Rajiformes             1        141  141.0   141.0  141  0.0 
+Rheiformes             1        146  146.0   146.0  146  0.0 
+Rodentia               10       146  146.0   146.2  147  0.4 
+Salmoniformes          2        148  148.0   148.0  148  0.0 
+Scandentia             1        146  146.0   146.0  146  0.0 
+Scombriformes          1        146  146.0   146.0  146  0.0 
+Siluriformes           2        146  147.0   147.0  148  1.4 
+Sirenia                1        146  146.0   146.0  146  0.0 
+Spariformes            1        148  148.0   148.0  148  0.0 
+Sphenisciformes        2        146  146.0   146.0  146  0.0 
+Spirochaetales         7        108  108.0   108.0  108  0.0 
+Squaliformes           1        142  142.0   142.0  142  0.0 
+Squamata               2        146  146.0   146.0  146  0.0 
+Struthioniformes       1        146  146.0   146.0  146  0.0 
+Suliformes             1        146  146.0   146.0  146  0.0 
+Testudines             4        146  146.5   146.5  147  0.6 
+
+Records by type:
+record_type                 records                                
+--------------------------  -------  ------------------------------
+Друг човешки глобин         4        █                             
+Не е хемоглобин (Borrelia)  7        █                             
+Ортолог на HBB (друг вид)   230      ██████████████████████████████
+Референция (човешки HBB)    1                                      
+
+Charts saved:
+  D:\Codes\UNI\BI\BI-project\output\length_by_order.png
+  D:\Codes\UNI\BI\BI-project\output\count_by_type.png

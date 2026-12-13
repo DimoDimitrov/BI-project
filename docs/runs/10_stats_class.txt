@@ -1,0 +1,25 @@
+> python main.py stats --by class
+
+Sequence length by class:
+class                records  min  median  mean   max  std 
+-------------------  -------  ---  ------  -----  ---  ----
+Actinopteri          23       14   147.0   141.1  148  27.7
+Amphibia             2        140  140.0   140.0  140  0.0 
+Aves                 36       146  146.0   146.1  147  0.3 
+Chondrichthyes       5        137  141.0   140.6  142  2.1 
+Lepidosauria         2        146  146.0   146.0  146  0.0 
+Mammalia             156      36   146.0   144.5  154  13.0
+NCBI няма ранг клас  11       146  146.0   146.3  147  0.5 
+Spirochaetia         7        108  108.0   108.0  108  0.0 
+
+Records by type:
+record_type                 records                                
+--------------------------  -------  ------------------------------
+Друг човешки глобин         4        █                             
+Не е хемоглобин (Borrelia)  7        █                             
+Ортолог на HBB (друг вид)   230      ██████████████████████████████
+Референция (човешки HBB)    1                                      
+
+Charts saved:
+  D:\Codes\UNI\BI\BI-project\output\length_by_class.png
+  D:\Codes\UNI\BI\BI-project\output\count_by_type.png

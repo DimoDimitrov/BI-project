@@ -1,0 +1,15 @@
+> python main.py align P68871 Q9TT34 --local
+
+Method:  Smith-Waterman (local), match +1, mismatch -1, linear gap penalty 2
+A:       P68871 (Homo sapiens), 147 aa
+B:       Q9TT34 (Pongo pygmaeus), 36 aa
+
+A  VCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH
+   |||||||||||||| |||||||||||||||||||||
+B  VCVLAHHFGKEFTPQVQAAYQKVVAGVANALAHKYH
+
+Score:     34
+Length:    36
+Identity:  35/36 (97.2%)
+Gaps:      0
+Region:    A 112..147, B 1..36

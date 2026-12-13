@@ -1,0 +1,14 @@
+> python main.py align P68871 P02070
+
+Method:  Needleman-Wunsch (global), match +1, mismatch -1, linear gap penalty 2
+A:       P68871 (Homo sapiens), 147 aa
+B:       P02070 (Bos taurus), 145 aa
+
+A  MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH
+   |  || ||| |||| |||| ||||||||||||||||||||||||||||||| |||| ||||||||||||  || |  ||| |||||| |||||||||||||||| ||||||| |||  |||||||  ||  ||||||||||||| ||
+B  M--LTAEEKAAVTAFWGKVKVDEVGGEALGRLLVVYPWTQRFFESFGDLSTADAVMNNPKVKAHGKKVLDSFSNGMKHLDDLKGTFAALSELHCDKLHVDPENFKLLGNVLVVVLARNFGKEFTPVLQADFQKVVAGVANALAHRYH
+
+Score:     97
+Length:    147
+Identity:  123/147 (83.7%)
+Gaps:      2

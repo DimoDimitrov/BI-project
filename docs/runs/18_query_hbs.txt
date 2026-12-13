@@ -1,0 +1,31 @@
+> python main.py query MVHLTPVEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH
+
+Query:   typed sequence, 147 aa (match +1, mismatch -1, gap penalty 2)
+
+Exact matches:
+  none
+
+Most similar records (Smith-Waterman, local), top 10 of 242:
+#   accession  organism                 group    score  identity
+--  ---------  -----------------------  -------  -----  --------
+1   P68871     Homo sapiens             Примати  145    99.3%   
+2   P68872     Pan paniscus             Примати  145    99.3%   
+3   P68873     Pan troglodytes          Примати  145    99.3%   
+4   P02024     Gorilla gorilla gorilla  Примати  143    98.6%   
+5   P02025     Hylobates lar            Примати  140    97.9%   
+6   P02032     Semnopithecus entellus   Примати  136    96.6%   
+7   P19885     Colobus polykomos        Примати  135    95.9%   
+8   Q6WN28     Callithrix jacchus       Примати  135    95.9%   
+9   P18985     Mico argentatus          Примати  134    95.9%   
+10  P68232     Ateles geoffroyi         Примати  133    95.2%   
+
+Best hit: P68871 (Homo sapiens), score 145, identity 99.3%
+Region:   query 1..147, record 1..147
+
+A  MVHLTPVEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH
+   |||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+B  MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH
+
+Differences from human HBB (P68871), Needleman-Wunsch, identity 99.3%:
+  1 substitution(s), 0 deleted and 0 inserted letter(s)
+  E7V

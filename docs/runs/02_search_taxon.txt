@@ -1,0 +1,60 @@
+> python main.py search --taxon Primates
+
+accession  organism_latin           organism_common                         taxon_group      length
+---------  -----------------------  --------------------------------------  ---------------  ------
+Q6WN29     Alouatta belzebul        Red-handed howler monkey                Примати          147   
+Q6WN26     Aotus azarae             Azara's night monkey                    Примати          147   
+P02035     Aotus trivirgatus        Three-striped night monkey              Примати          146   
+P68234     Ateles belzebuth         White-bellied spider monkey             Примати          147   
+P68232     Ateles geoffroyi         Black-handed spider monkey              Примати          147   
+Q6WN22     Ateles paniscus          Red-faced black spider monkey           Примати          147   
+Q6WN21     Callimico goeldii        Goeldi's monkey                         Примати          147   
+Q6WN28     Callithrix jacchus       White-tufted-ear marmoset               Примати          147   
+P13557     Carlito syrichta         Philippine tarsier                      Примати          147   
+P02040     Cebus albifrons          White-fronted capuchin                  Примати          146   
+P67822     Cebus capucinus          White-faced sapajou                     Примати          146   
+P02051     Cephalopachus bancanus   Western tarsier                         Примати          146   
+P02031     Cercocebus atys          Sooty mangabey                          Примати          146   
+Q6WN20     Cheracebus torquatus     Collared titi monkey                    Примати          147   
+P02028     Chlorocebus aethiops     Green monkey                            Примати          146   
+Q9TT33     Colobus guereza          Mantled guereza                         Примати          41    
+P19885     Colobus polykomos        Western black-and-white colobus monkey  Примати          147   
+P02053     Eulemur fulvus fulvus    Brown lemur                             Примати          147   
+P02024     Gorilla gorilla gorilla  Western lowland gorilla                 Примати          147   
+Q7M3C2     Hapalemur griseus        Gray gentle lemur                       Примати          146   
+P68871     Homo sapiens             Human                                   Примати          147   
+P02025     Hylobates lar            Lar gibbon                              Примати          146   
+Q6WN25     Lagothrix lagotricha     Brown woolly monkey                     Примати          147   
+P02054     Lemur catta              Ring-tailed lemur                       Примати          146   
+P02039     Leontocebus fuscicollis  Brown-mantled tamarin                   Примати          146   
+P68054     Leontocebus nigricollis  Black-mantled tamarin                   Примати          146   
+P02048     Loris tardigradus        Slender loris                           Примати          146   
+P68224     Macaca arctoides         Stump-tailed macaque                    Примати          147   
+P68223     Macaca fascicularis      Crab-eating macaque                     Примати          147   
+P68222     Macaca fuscata fuscata   Japanese macaque                        Примати          147   
+P02026     Macaca mulatta           Rhesus macaque                          Примати          146   
+P68225     Macaca nemestrina        Pig-tailed macaque                      Примати          147   
+P08259     Mandrillus sphinx        Mandrill                                Примати          146   
+P18985     Mico argentatus          Silvery marmoset                        Примати          146   
+P02049     Nycticebus coucang       Malaysian slow loris                    Примати          146   
+P02050     Otolemur crassicaudatus  Brown greater galago                    Примати          146   
+P68872     Pan paniscus             Pygmy chimpanzee                        Примати          147   
+P68873     Pan troglodytes          Chimpanzee                              Примати          147   
+Q9TSP1     Papio anubis             Olive baboon                            Примати          147   
+P02030     Papio cynocephalus       Yellow baboon                           Примати          146   
+P02033     Piliocolobus badius      Western red colobus                     Примати          146   
+Q6WN27     Pithecia pithecia        White-faced saki                        Примати          147   
+Q9TT34     Pongo pygmaeus           Bornean orangutan                       Примати          36    
+P02038     Saguinus mystax          Moustached tamarin                      Примати          146   
+P68055     Saguinus oedipus         Cotton-top tamarin                      Примати          146   
+P02036     Saimiri sciureus         Common squirrel monkey                  Примати          147   
+P67821     Sapajus apella           Brown-capped capuchin                   Примати          147   
+P02032     Semnopithecus entellus   Northern plains gray langur             Примати          146   
+P02029     Theropithecus gelada     Gelada baboon                           Примати          146   
+P21667     Varecia variegata        Black-and-white ruffed lemur            Примати          146   
+P02144     Homo sapiens             Human                                   Човешки глобини  154   
+P69891     Homo sapiens             Human                                   Човешки глобини  147   
+P69905     Homo sapiens             Human                                   Човешки глобини  142   
+P02042     Homo sapiens             Human                                   Човешки глобини  147   
+
+54 record(s) found.

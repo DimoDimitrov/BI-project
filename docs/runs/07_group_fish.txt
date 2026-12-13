@@ -1,0 +1,51 @@
+> python main.py group риби
+
+Group:   Костни риби, Хрущялни риби
+Records: 30
+
+Sequence length (aa):
+measure         value
+--------------  -----
+min             14   
+median          147.0
+mean            141.4
+max             148  
+std. deviation  24.2 
+
+By order:
+order                  records  min  median  mean   max
+---------------------  -------  ---  ------  -----  ---
+Carangiformes          1        148  148.0   148.0  148
+Carcharhiniformes      1        137  137.0   137.0  137
+Ceratodontiformes      1        147  147.0   147.0  147
+Cichliformes           1        14   14.0    14.0   14 
+Coelacanthiformes      1        146  146.0   146.0  146
+Cypriniformes          1        147  147.0   147.0  147
+Gadiformes             3        147  147.0   147.0  147
+Gymnotiformes          1        147  147.0   147.0  147
+Heterodontiformes      1        141  141.0   141.0  141
+Myliobatiformes        1        142  142.0   142.0  142
+NCBI няма ранг разред  1        147  147.0   147.0  147
+Perciformes            9        146  146.0   146.4  147
+Rajiformes             1        141  141.0   141.0  141
+Salmoniformes          2        148  148.0   148.0  148
+Scombriformes          1        146  146.0   146.0  146
+Siluriformes           2        146  147.0   147.0  148
+Spariformes            1        148  148.0   148.0  148
+Squaliformes           1        142  142.0   142.0  142
+
+Length distribution:
+length  records                                
+------  -------  ------------------------------
+14      1        ███                           
+137     1        ███                           
+141     2        █████                         
+142     2        █████                         
+146     8        ██████████████████████        
+147     11       ██████████████████████████████
+148     5        ██████████████                
+
+Identity to human HBB (P68871), Needleman-Wunsch, match +1, mismatch -1, gap 2:
+  mean 44.4%, median 45.2%, min 8.2%, max 56.3%
+  least similar: P83761 (Oreochromis mossambicus), 8.2%
+  most similar:  O13163 (Silurus asotus), 56.3%

@@ -1,0 +1,11 @@
+> python main.py search --organism homo
+
+accession  organism_latin  organism_common  taxon_group      length
+---------  --------------  ---------------  ---------------  ------
+P68871     Homo sapiens    Human            Примати          147   
+P02042     Homo sapiens    Human            Човешки глобини  147   
+P02144     Homo sapiens    Human            Човешки глобини  154   
+P69891     Homo sapiens    Human            Човешки глобини  147   
+P69905     Homo sapiens    Human            Човешки глобини  142   
+
+5 record(s) found.

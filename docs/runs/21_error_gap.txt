@@ -1,0 +1,3 @@
+> python main.py align P68871 P02070 --gap -3
+
+The gap penalty is given as a positive number, e.g. --gap 2.

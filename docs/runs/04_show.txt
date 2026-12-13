@@ -1,0 +1,51 @@
+> python main.py show P68871
+
+id                      1
+accession               P68871
+entry_name              HBB_HUMAN
+record_type             Референция (човешки HBB)
+gene                    HBB
+protein                 Hemoglobin subunit beta
+organism_latin          Homo sapiens
+organism_common         Human
+taxon_id                9606
+phylum                  Chordata
+class                   Mammalia
+order                   Primates
+family                  Hominidae
+genus                   Homo
+taxon_group             Примати
+length                  147
+mass_da                 15998
+protein_existence       Evidence at protein level
+annotation_score        5.0
+is_fragment             не
+chain                   2..147
+initiator_met           отстранен (Met1)
+protein_family          Globin family
+function                Involved in oxygen transport from the lung to the various peripheral tissues. | LVV-hemorphin-7 potentiates the activity of bradykinin, causing a decrease in blood pressure. | [Spinorphin]: Functions as an endogenous inhibitor of enkephalin-degrading enzymes such as DPP3, and as a selective antagonist of the P2RX3 receptor which is involved in pain signaling, these properties implicate it as a regulator of pain and inflammation.
+subunit                 Heterotetramer of two alpha chains and two beta chains in adult hemoglobin A (HbA). Heterotetramer of two zeta chains and two beta chains in hemoglobin Portland-2, detected in fetuses and neonates with homozygous alpha-thalassemia.
+tissue                  Red blood cells.
+keywords                3D-structure;Acetylation;Congenital dyserythropoietic anemia;Direct protein sequencing;Disease variant;Glycation;Glycoprotein;Heme;Hereditary hemolytic anemia;Hypotensive agent;Iron;Metal-binding;Oxygen transport;Phosphoprotein;Proteomics identification;Pyruvate;Reference proteome;S-nitrosylation;Transport;Vasoactive
+binding_sites           2:(2R)-2,3-bisphosphoglycerate; 3:(2R)-2,3-bisphosphoglycerate; 64:heme b (distal binding residue); 83:(2R)-2,3-bisphosphoglycerate; 93:heme b (proximal binding residue); 144:(2R)-2,3-bisphosphoglycerate
+modified_residues       2:N-acetylvaline; 2:N-pyruvate 2-iminyl-valine; in Hb A1b; 10:Phosphoserine; 13:Phosphothreonine; 45:Phosphoserine; 51:Phosphothreonine; 60:N6-acetyllysine; 83:N6-acetyllysine; 88:Phosphothreonine; 94:S-nitrosocysteine; 145:N6-acetyllysine; alternate
+pfam                    PF00042
+interpro                IPR000971;IPR009050;IPR012292;IPR002337;IPR050056
+prosite                 PS01033
+pdb_structures_count    350
+pdb_ids_first5          1A00;1A01;1A0U;1A0Z;1A3N
+pubmed_count            137
+natural_variants_count  261
+disease                 Heinz body anemias (HEIBAN, MIM:140700); Beta-thalassemia (B-THAL, MIM:613985); Sickle cell disease (SKCA, MIM:603903); Beta-thalassemia, dominant, inclusion body type (B-THALIB, MIM:603902)
+disease_class           свързан със заболяване
+include_in_study        да
+exclude_reason          включен
+uniprot_entry_version   220
+sequence_version        2
+date_created            1986-07-21
+date_modified           2026-11-04
+source                  UniProtKB/Swiss-Prot (reviewed)
+url                     https://www.uniprot.org/uniprotkb/P68871/entry
+
+sequence (147 aa):
+MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAHGKKVLGAFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVANALAHKYH
